@@ -39,6 +39,10 @@ _OPTOUT_RE = re.compile(
     re.IGNORECASE,
 )
 _BUSINESS_SEGMENTS = {"enterprise", "smb"}
+# Consent values that still permit marketing — an opt-out note against one of
+# these is a genuine conflict. If consent already reflects the opt-out (e.g.
+# "withdrawn"), the record is consistent and must not be nominated.
+_CONSENT_ALLOWS = {"granted", "allowed", "yes", "true", "opt-in", "opted-in", "subscribed"}
 
 
 # --- schema for the LLM's structured reply -------------------------------------
@@ -82,6 +86,7 @@ def _suspicion_hints(row: pd.Series) -> list[str]:
     website = row.get("website")
     notes = row.get("notes")
     segment = str(row.get("campaign_segment") or "").strip().lower()
+    consent = str(row.get("consent") or "").strip().lower()
 
     if ctype == "person" and _COMPANY_RE.search(first):
         hints.append("first_name looks like a company name")
@@ -92,8 +97,16 @@ def _suspicion_hints(row: pd.Series) -> list[str]:
         if edom and wdom and edom not in wdom and wdom not in edom:
             hints.append(f"email domain '{edom}' differs from website domain '{wdom}'")
 
-    if not _is_blank(notes) and _OPTOUT_RE.search(str(notes)):
-        hints.append("notes mention an opt-out / do-not-contact request")
+    # An opt-out note is only a conflict if consent STILL permits marketing.
+    # If consent already reflects the opt-out (e.g. withdrawn), it's consistent.
+    if (
+        not _is_blank(notes)
+        and _OPTOUT_RE.search(str(notes))
+        and consent in _CONSENT_ALLOWS
+    ):
+        hints.append(
+            f"notes mention an opt-out request but consent is still '{consent}'"
+        )
 
     if not _is_blank(website) and not _looks_like_url(str(website)):
         hints.append("website field does not contain a URL (possible field mapping error)")
@@ -130,8 +143,10 @@ _SYSTEM_PROMPT = (
     "(or vice-versa).\n"
     "- EMAIL_DOMAIN_MISMATCH: the email domain is inconsistent with the "
     "organisation's website/name in a way that suggests a wrong or personal address.\n"
-    "- CONSENT_CONFLICT: notes indicate the contact opted out / asked not to be "
-    "contacted, yet consent still permits marketing.\n"
+    "- CONSENT_CONFLICT: the notes indicate the contact opted out / asked not to "
+    "be contacted, AND the consent value STILL permits marketing (e.g. granted, "
+    "allowed). If the consent value already reflects the opt-out (e.g. withdrawn, "
+    "revoked, unsubscribed), the record is CONSISTENT — do NOT flag it.\n"
     "- SEGMENT_MISMATCH: the campaign_segment contradicts the customer type or "
     "the record's description.\n"
     "- FIELD_MAPPING_ERROR: free text or a value sits in the wrong structured "
