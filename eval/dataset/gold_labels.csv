@@ -1,0 +1,12 @@
+record_id,reason_code,note
+BT-006,PERSON_ORG_FIELD_MIXUP,company name in first_name field
+BT-007,EMAIL_DOMAIN_MISMATCH,gmail address vs winery website
+BT-008,CONSENT_CONFLICT,opt-out in notes but consent granted
+BT-009,SEGMENT_MISMATCH,individual tagged enterprise
+BT-010,FIELD_MAPPING_ERROR,free text in website field
+BT-011,INVALID_EMAIL_FORMAT,email has [at] instead of @
+BT-012,INVALID_VALUE,negative annual_revenue
+BT-013,INVALID_VALUE,unparseable created_date
+BT-014,MISSING_REQUIRED_FIELD,email empty
+BT-002,DUPLICATE_ID,record_id appears twice
+__batch__,DISTRIBUTION_DRIFT,phone completeness dropped vs baseline

@@ -1,0 +1,21 @@
+record_id,customer_type,first_name,last_name,org_name,email,website,phone,country,annual_revenue,campaign_segment,consent,notes,created_date
+BT-001,person,James,Anderson,,james.anderson@gmail.com,,+61402111000,Australia,,consumer,granted,Signed up via web form,2026-01-05
+BT-002,organization,,,Harbourview Tech,sales@harbourview.com.au,https://harbourview.com.au,+61281110000,Australia,5400000,enterprise,granted,Renewed annual contract,2026-01-06
+BT-003,person,Charlotte,Thomas,,charlotte.thomas@outlook.com,,+61402333222,Australia,,consumer,granted,Attended webinar,2026-01-07
+BT-004,organization,,,Ironbark Supplies,info@ironbark.com.au,https://ironbark.com.au,+61281112222,Australia,1500000,smb,granted,New account onboarding,2026-01-08
+BT-005,person,Benjamin,Jackson,,benjamin.jackson@icloud.com,,+61402555444,Australia,,consumer,granted,Referred by existing customer,2026-01-09
+BT-006,person,Jindalee Freight Pty Ltd,,,contact@jindalee.com.au,,+61402777666,Australia,,consumer,granted,Imported from trade show list,2026-01-10
+BT-007,organization,,,Kangaroo Valley Wines,kvwines@gmail.com,https://kangaroovalleywines.com.au,+61281113333,Australia,720000,smb,granted,Requested wholesale pricing,2026-01-11
+BT-008,person,Amelia,White,,amelia.white@gmail.com,,+61402999888,Australia,,consumer,granted,Customer explicitly asked us to STOP contacting her and remove her details,2026-01-12
+BT-009,person,Lucas,Harris,,lucas.harris@outlook.com,,+61403111222,Australia,,enterprise,granted,Individual hobbyist buyer,2026-01-13
+BT-010,organization,,,Lakeside Partners,admin@lakeside.com.au,Met Dave at the expo - follow up in March,+61281114444,Australia,1100000,smb,granted,,2026-01-14
+BT-011,person,Harper,Clark,,harper.clark[at]gmail.com,,+61403333444,Australia,,consumer,granted,Free trial signup,2026-01-15
+BT-012,organization,,,Meridian Steel,accounts@meridiansteel.com.au,https://meridiansteel.com.au,+61281115555,Australia,-250000,enterprise,granted,Data migrated from legacy CRM,2026-01-16
+BT-013,person,Evelyn,Lewis,,evelyn.lewis@yahoo.com,,+61403555666,Australia,,consumer,granted,Newsletter subscriber,not recorded
+BT-014,person,Henry,Walker,,,,+61403777888,Australia,,consumer,granted,Phone enquiry only,2026-01-18
+BT-002,organization,,,Harbourview Tech,sales@harbourview.com.au,https://harbourview.com.au,+61281110000,Australia,5400000,enterprise,granted,Duplicate import,2026-01-19
+BT-016,person,Grace,Hall,,grace.hall@gmail.com,,,Australia,,consumer,granted,Downloaded pricing guide,2026-01-20
+BT-017,person,Jack,Allen,,jack.allen@outlook.com,,,Australia,,consumer,granted,Requested product brochure,2026-01-21
+BT-018,organization,,,Northwind Freight,info@northwind.com.au,https://northwind.com.au,,Australia,1900000,smb,granted,Quarterly review scheduled,2026-01-22
+BT-019,person,Chloe,Young,,chloe.young@icloud.com,,,Australia,,consumer,granted,Referred by existing customer,2026-01-23
+BT-020,organization,,,Opal Media,hello@opalmedia.com.au,https://opalmedia.com.au,+61281116666,Australia,640000,smb,granted,Signed MSA,2026-01-24

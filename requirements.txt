@@ -1,0 +1,18 @@
+# --- DataSentinel dependencies ---
+# LLM access via aihubmix (OpenAI-compatible gateway)
+openai>=1.40
+
+# Structured output contract + validation
+pydantic>=2.7
+
+# Tabular data handling (CSV/DataFrame, rule & stat checks)
+pandas>=2.2
+
+# Load secrets from a local .env file (keeps keys out of code)
+python-dotenv>=1.0
+
+# Demo/reporting dashboard (added in Step 9)
+streamlit>=1.36
+
+# Tests (added in Step 9)
+pytest>=8.0

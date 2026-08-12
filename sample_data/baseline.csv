@@ -1,0 +1,16 @@
+record_id,customer_type,first_name,last_name,org_name,email,website,phone,country,annual_revenue,campaign_segment,consent,notes,created_date
+B-001,person,Emma,Watson,,emma.watson@gmail.com,,+61400111222,Australia,,consumer,granted,Signed up via web form,2025-11-03
+B-002,person,Liam,Nguyen,,liam.nguyen@outlook.com,,+61400333444,Australia,,consumer,granted,Requested product brochure,2025-11-05
+B-003,person,Olivia,Smith,,olivia.smith@yahoo.com,,+61400555666,Australia,,consumer,withdrawn,Unsubscribed from newsletter,2025-11-06
+B-004,person,Noah,Brown,,noah.brown@gmail.com,,+61400777888,Australia,,consumer,granted,Attended webinar,2025-11-08
+B-005,person,Ava,Wilson,,ava.wilson@icloud.com,,+61400999000,Australia,,consumer,granted,Referred by existing customer,2025-11-10
+B-006,organization,,,Acme Manufacturing,accounts@acme.com.au,https://acme.com.au,+61280001111,Australia,4500000,enterprise,granted,Renewed annual contract,2025-11-02
+B-007,organization,,,Bluegum Retail,info@bluegum.com.au,https://bluegum.com.au,+61280002222,Australia,1200000,smb,granted,New account onboarding,2025-11-04
+B-008,organization,,,Coral Consulting,hello@coralconsulting.com,https://coralconsulting.com,+61280003333,Australia,850000,smb,granted,Signed MSA,2025-11-07
+B-009,organization,,,Deltaflow Systems,sales@deltaflow.io,https://deltaflow.io,+61280004444,Australia,6700000,enterprise,granted,Expansion opportunity,2025-11-09
+B-010,organization,,,Everest Foods,contact@everestfoods.com.au,https://everestfoods.com.au,+61280005555,Australia,2300000,smb,granted,Quarterly review scheduled,2025-11-11
+B-011,person,Mia,Taylor,,mia.taylor@gmail.com,,+61401112233,Australia,,consumer,granted,Downloaded pricing guide,2025-11-12
+B-012,person,Ethan,Lee,,ethan.lee@outlook.com,,+61401445566,Australia,,consumer,granted,Free trial signup,2025-11-13
+B-013,organization,,,Fernbrook Group,admin@fernbrook.com.au,https://fernbrook.com.au,+61280006666,Australia,3100000,enterprise,granted,Contract under negotiation,2025-11-14
+B-014,organization,,,Gulfstream Logistics,ops@gulfstream.com.au,https://gulfstream.com.au,+61280007777,Australia,980000,smb,granted,Requested case study,2025-11-15
+B-015,person,Sophia,Martin,,sophia.martin@yahoo.com,,+61401778899,Australia,,consumer,granted,Newsletter subscriber,2025-11-16
